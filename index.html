@@ -1,0 +1,2608 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>  Học Cách quyết định </title>
+    
+    
+                     <!-- Nơi chèn CSS hoặc link tới file CSS -->
+    <style>
+        /*====================STYLE dùng cho CSS=============================*/
+        
+        
+        
+/*====================STYLE dùng cho nền=============================*/
+
+ .active { background-color: #ffe066 !important; border-color: #ff9900; }
+
+body {
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  gap: 20px;
+  background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWNyZThzb2xpYWN4NmdqOHBuY3FqNTh2ZTlsZGd3YXRjbWJwNGNzMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/s9cu1TZU37KY8/giphy.webp");
+  background-size: cover;       /* phủ kín màn hình */
+  background-position: center;  /* canh giữa */
+  
+}
+
+/*====================STYLE dùng cho tiêu đề trang=============================*/
+
+/*=======================================3 bảng hàng ngang=========================*/
+
+.A {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cột đều nhau */
+  gap: 20px; /* khoảng cách giữa các cột */
+  margin: auto;
+  width: 90%;
+  border: 10px solid #FFF176;
+  border-radius: 50px;
+  padding: 15px;
+
+}
+
+  
+  /*==============chữ học cách quyết định==================*/
+  
+  
+ .boq1 h1 {
+  font-family: 'Times New Roman', cursive;
+  font-size: 3vw;
+  font-weight: 700;
+   border: 20px solid #1e3a8a;
+  border-radius: 50px;
+  width : 50%;
+ margin:auto;
+   color: #5c3317;   text-transform: uppercase;
+  letter-spacing: 2px;
+
+  /* Hiệu ứng ánh sáng lung linh mạnh hơn */
+  text-shadow:
+    0 0 6px #fff8e188,
+    0 0 12px #f4d03f88,
+    0 0 20px #f1c40faa,
+    0 0 35px #e0b94faa,
+    0 0 50px #f1c40fff;
+
+  display: inline-block;
+  position: relative;
+
+  /* animation nhấp nháy và phóng to */
+  animation: glowPulseStrong 2s ease-in-out infinite;
+}
+
+@keyframes glowPulseStrong {
+  0% {
+    text-shadow:
+      0 0 6px #fff8e188,
+      0 0 12px #f4d03f88,
+      0 0 20px #f1c40faa,
+      0 0 35px #e0b94faa,
+      0 0 50px #f1c40fff;
+    transform: scale(1);
+  }
+  50% {
+    text-shadow:
+      0 0 12px #fff8e1ff,
+      0 0 24px #f4d03fff,
+      0 0 40px #f1c40fff,
+      0 0 60px #e0b94fff,
+      0 0 80px #f1c40fff;
+    transform: scale(1.05);
+  }
+  100% {
+    text-shadow:
+      0 0 6px #fff8e188,
+      0 0 12px #f4d03f88,
+      0 0 20px #f1c40faa,
+      0 0 35px #e0b94faa,
+      0 0 50px #f1c40fff;
+    transform: scale(1);
+  }
+}
+
+/*==================hộp chúc bạn may mắn===================*/
+
+
+.boq2 {
+  width: 30%;
+  overflow: hidden; /* ẩn chữ vượt ra ngoài */
+  padding: 10px;
+  border: 15px solid #1e3a8a;
+  border-radius: 50px;
+  background-color: #f0f8ff;
+  
+   margin:auto;
+
+}
+
+.boq2 .highlight-title {
+  display: block;
+  white-space: nowrap;
+  font-size: 1.2vw;
+   font-weight: bold;
+   
+  color: red;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ffd700, 0 0 20px #ff8c00; /* phát sáng */
+  animation: marquee 8s linear infinite; /* chữ chạy liên tục */
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%); }  /* bắt đầu bên phải */
+  100% { transform: translateX(-100%); } /* kết thúc bên trái */
+}
+.boq2:hover {
+  transform: scale(1.02);        /* phóng to nhẹ khi hover */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/*========================chữ chúc bạn may mắn=======================*/
+
+
+
+.boq2 h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.4vw;               /* to hơn một chút */
+  font-weight: bold;
+  text-align: center;            /* căn giữa */
+  
+  color: #ffeb3b;                /* vàng chanh đẹp hơn */
+  
+  text-shadow: 
+     2px 2px 6px rgba(0,0,0,0.6), /* đổ bóng để dễ đọc */
+     0 0 8px #ffd700,             /* ánh sáng vàng */
+     0 0 15px #ffa500;            /* ánh sáng cam thêm chiều sâu */
+  
+  letter-spacing: 2px;           /* giãn chữ sang trọng */
+  font-family: 'Trebuchet MS', sans-serif; /* font hiện đại */
+  
+  animation: glowTitle 4s infinite alternate; /* thêm hiệu ứng */
+}
+
+@keyframes glowTitle {
+  from {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6),
+                 0 0 8px #ffd700,
+                 0 0 15px #ffa500;
+  }
+  to {
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8),
+                 0 0 15px #ffff33,
+                 0 0 25px #ff9900;
+  }
+}
+
+
+/*====================NÚT SELECST GỬI NGÂN HÀNG=============================*/
+/*====================NÚT SELECST GỬI NGÂN HÀNG=============================*/
+/*====================NÚT SELECST GỬI NGÂN HÀNG=============================*/
+/*====================NÚT SELECST GỬI NGÂN HÀNG=============================*/
+/*====================NÚT SELECST GỬI NGÂN HÀNG=============================*/
+
+
+/* ======= KHỐI B TỔNG ======= */
+.B {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 95%;
+  border: 6px solid #1e3a8a;
+  margin:auto;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,50,0.1);
+  
+}
+
+/* ======= KHỐI TRÁI ======= */
+.boq1 {
+  display: grid;
+  grid-template-row: repeat(2, 1fr); /* 3 cột đều nhau */
+  align-items: center;        /* căn giữa dọc nếu muốn */
+  text-align: center;
+  background-image: url("https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/474095rem/hinh-anh-mat-me-mua-he_044800626.jpg");
+  border-radius: 20px;
+  border: 6px solid #1e3a8a;
+  gap: 20px; 
+  width: 80%; /* không lớn hơn */ 
+  padding: 15px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ======= KHỐI PHẢI: NGÂN HÀNG ======= */
+.kkk {
+  flex: 1 1 auto;   /* co giãn đều */
+  
+  max-width: 20%; /* không lớn hơn */  
+  background: linear-gradient(180deg, #dbeafe, #ffffff);
+  border: 6px solid #1e3a8a;
+  border-radius: 40px;
+   
+  padding: 15px 20px;
+  box-shadow: 0 3px 10px rgba(30,64,175,0.2);
+}
+
+/* ======= TIÊU ĐỀ NGÂN HÀNG ======= */
+.kkk h2 {
+  font-size: 1vw;
+  text-align: center;
+  padding: 5px;
+  margin-bottom: 10px;
+  color: #1e3a8a;
+  
+  /* ==== Hiệu ứng lung linh ==== */
+  text-shadow: 
+    1px 1px 2px #ffffff,   /* ánh sáng trắng */
+    0 0 5px #1976d2,       /* ánh sáng xanh nhạt */
+    0 0 10px #1976d2,      /* ánh sáng xanh đậm */
+    0 0 15px #42a5f5;      /* ánh sáng xanh mạnh hơn */
+  
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    text-shadow: 
+      1px 1px 2px #ffffff,
+      0 0 5px #1976d2,
+      0 0 10px #1976d2,
+      0 0 15px #42a5f5;
+  }
+  50% {
+    text-shadow: 
+      1px 1px 2px #ffffff,
+      0 0 8px #42a5f5,
+      0 0 15px #1e88e5,
+      0 0 20px #64b5f6;
+  }
+  100% {
+    text-shadow: 
+      1px 1px 2px #ffffff,
+      0 0 5px #1976d2,
+      0 0 10px #1976d2,
+      0 0 15px #42a5f5;
+  }
+}
+
+/* ======= KHỐI BÊN TRONG NGÂN HÀNG ======= */
+.kkk2 {
+  display: grid;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;     
+
+  grid-template-columns: repeat(2, 1fr); /* 2 cột bằng nhau */
+  gap: 15px; 
+  padding: 10px;                            /* khoảng cách giữa các ô */
+}
+
+/* ======= CÁC Ô GỬI / RÚT ======= */
+.bank-box {
+ margin-left: auto;
+  margin-right: auto;
+  width: 80%;     
+  background: #ffcccc;
+  border: 1px solid #60a5fa;
+  border-radius: 60px;
+   
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,80,0.08);
+}
+
+.bank-box label {
+  font-size: 1vw;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: #1d4ed8;}
+
+.bank-box input, .bank-box select {
+  width: 80%;              /* vừa hộp, không tràn */
+  font-size: 1vw;
+  padding: 6px 10px;
+    border-radius: 50px;
+  border: 5px solid #60a5fa;
+  text-align: center;      /* chữ căn giữa */
+  margin-top: 8px;
+}
+
+/* ======= SELECT VÀ NÚT CẠNH NHAU ======= */
+.bank-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.b2 {
+  font-size: 1vw;
+  padding: 6px 10px;
+}
+
+.kkk-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 1vw;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.kkk-button:hover {
+  background: #1d4ed8;
+}
+
+.PPP
+{
+  
+  display: block;                        /* bắt buộc xuóng dòng */
+  top: 1px;                              /* kéo chữ lên */
+  font-size: 2vw;                         /* kích thước chữ */
+  font-style: italic;                     /* độ nghiêng chữ */
+  font-weight: bold;                       /* độ đậm chữ */
+  text-align: center;                       /* căn giữa */
+  
+  /* Gradient chữ lung linh nhưng nhẹ hơn để dễ đọc */
+  color: #c62828;                           /* màu vàng tươi */
+  -webkit-background-clip: unset;         /* bỏ clip gradient */
+  -webkit-text-fill-color: unset;          /* bỏ fill transparent */
+
+  /* Shadow nhẹ, dễ nhìn hơn */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6);
+  
+  
+  
+  animation: glow 2s ease-in-out infinite alternate;                              /* hiệu ứng nhấp nháy*/
+}
+
+@keyframes glow {
+  0% { text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6); }
+  50% { text-shadow: 1px 1px 8px rgba(0,0,0,0.6), 0 0 15px rgba(255,255,255,0.8); }
+  100% { text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6); }
+}/*====================các ô trong bảng tài chính=============================*/
+
+
+
+
+
+
+
+
+
+
+
+/*====================STYLE dùng cho reset+play=============================*/
+/*====================STYLE dùng cho reset+play=============================*/
+/*=======================STYLE dùng cho reset+play=============================*/
+/*====================STYLE dùng cho reset+play=============================*/
+/*====================STYLE dùng cho reset+play=============================*/
+/*====================STYLE dùng cho reset+play=============================*/
+/*===================hộp bọc cả 3 nút reset+play=================*/
+
+
+.b1 {
+  
+  background-image: url("https://cdn.pixabay.com/animation/2023/01/30/00/43/00-43-04-563_512.gif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 5px solid #1976d2;
+  border-radius: 20px;
+  padding: 25px;
+   
+  text-align: center;
+  font-size: 2vw;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 25px rgba(25, 118, 210, 0.6), 0 0 50px rgba(13, 71, 161, 0.5);
+  overflow: hidden;
+  animation: glowBox 3s ease-in-out infinite alternate;
+}
+
+/* Hiệu ứng ánh sáng chạy quanh khung */
+.b1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  background: linear-gradient(45deg, #0D47A1, #1976D2, #42A5F5, #0D47A1);
+  background-size: 300% 300%;
+  animation: borderFlow 6s linear infinite;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Hiệu ứng lung linh tổng thể */
+@keyframes glowBox {
+  0% { box-shadow: 0 0 20px rgba(25,118,210,0.4), 0 0 40px rgba(13,71,161,0.3); }
+  50% { box-shadow: 0 0 60px rgba(25,118,210,0.9), 0 0 100px rgba(13,71,161,0.7); }
+  100% { box-shadow: 0 0 25px rgba(25,118,210,0.6), 0 0 50px rgba(13,71,161,0.5); }
+}
+
+/* Viền sáng chuyển động */
+@keyframes borderFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+  /*=====================chữ chọn nghề nghiệp và nhấn play============*/
+  
+  
+.b1 label {                           /* tiêu đề bên trong */
+  font-family: "Times new roman", sans-serif; /* font đậm, to */
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.8); /* giúp chữ nổi trên nền */
+  font-size: 2vw;       /* tiêu đề to hơn */
+  font-weight: bold;     /* in đậm */
+  font-style: italic;
+  text-align: center;    /* căn giữa cho đẹp */
+  color: #1E3A8A;        /* xanh đậm cho nổi bật */
+}
+
+
+
+
+
+/*=====================nút reset+nút play============*/
+
+
+
+.b1 button {                            /* hộp thứ 2 bên trong */
+padding: 12px 28px;
+  margin: 10px;
+  font-size: 1vw;
+  font-weight: bold;
+  color: white;
+  background-color: #007BFF; /* xanh nổi bật */
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  transform: skewX(-10deg); /* nghiêng nút */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  
+  }
+  /* Hiệu ứng khi hover */
+.b1 button:hover {
+  background-color: #0056b3;
+  transform: skewX(-10deg) scale(1.1); /* nghiêng + phóng to khi hover */
+}
+
+
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+/*====================STYLE dùng cho bản tài chính=============================*/
+
+/*====================hộp tài chính=============================*/
+
+ .c1 { /* hộp 1 lung linh */
+  background-color: #f0f8ff; 
+  border: 20px solid #1976d2;
+  border-radius: 30px;
+  font-style: italic; 
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3), 0 0 20px rgba(255,255,255,0.3) inset;
+  background-image: url("https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/474095imL/hinh-anh-dep-ngay-he_044800454.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #1976d2;           
+  font-size: 2vw;     /*================chỉnh cỡ chữ bảng tài chính ở dây===============*/
+  text-shadow: 1px 1px 3px #000, 0 0 8px #1976d2;  /* chữ lung linh */
+  transition: all 0.5s ease;
+}
+
+.c1:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4), 0 0 30px rgba(255,255,255,0.5) inset;
+}
+
+
+/*============================chữ bảng tài chính=========================*/
+.c1 h3 {
+ 
+  font-size: 2.5vw;
+  font-style: italic;
+  font-weight: bold;
+  text-align: center; /* căn giữa */
+  
+  /* Gradient chữ lung linh nhưng nhẹ hơn để dễ đọc */
+  color: #ffea00;              /* màu vàng tươi */
+  -webkit-background-clip: unset;  /* bỏ clip gradient */
+  -webkit-text-fill-color: unset;  /* bỏ fill transparent */
+
+  /* Shadow nhẹ, dễ nhìn hơn */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6);
+  
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% { text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6); }
+  50% { text-shadow: 1px 1px 8px rgba(0,0,0,0.6), 0 0 15px rgba(255,255,255,0.8); }
+  100% { text-shadow: 1px 1px 5px rgba(0,0,0,0.5), 0 0 10px rgba(255,255,255,0.6); }
+}/*====================các ô trong bảng tài chính=============================*/
+
+.c2 {
+  
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);    /* 3 hàng bằng nhau, chiếm toàn bộ chiều cao */ 
+  gap: 20px; 
+  margin: auto;
+  border: 5px solid #ccc;  
+  text-align: start;
+          
+}
+
+
+/*======================hộp chưa chứ thu nhập====================*/
+
+.c3 {
+  text-align: center;
+  padding:25px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2), 0 0 15px rgba(0,150,255,0.3) inset;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-size: 2vw;  
+     
+}
+
+.c3:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 0 25px rgba(0,150,255,0.6) inset;
+}
+
+.c3 ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+/*====================chỉnh font chữ trong hộp con của bảng tài  chính=================*/
+
+.c3 li {
+  margin-bottom: 2px;
+  font-size: 1vw;      /* chữ cực lớn */
+  font-weight: 700; 
+      
+  color: #ff073a;  /* đỏ neon rực rỡ */
+  text-shadow: 
+    0 0 5px #ffffff,
+    0 0 10px #00f0ff,
+    0 0 20px #00f0ff,
+    0 0 30px #ffffff,
+    0 0 40px #00f0ff,
+    0 0 55px #00f0ff,
+    0 0 75px #ffffff,
+  transition: all 0.3s ease-in-out;
+}
+
+.c3 li:hover {
+  color: #ff6ec7; /* hồng neon khi hover */
+  text-shadow:
+    0 0 10px #ff6ec7,
+    0 0 20px #ff6ec7,
+    0 0 30px #ff6ec7,
+    0 0 40px #ff6ec7,
+    0 0 50px #ff6ec7,
+    0 0 60px #ff6ec7,
+    0 0 70px #ff6ec7;
+  transform: scale(1.1);
+}
+/*====================chỉnh font số liệu=================*/
+.c3 ul li span {
+  
+  font-weight: 800;      
+  color: #ffea00;   
+  display: block;
+  font-size: 1vw;          
+  text-shadow: 0 0 5px rgba(255,200,0,0.8),
+               0 0 10px rgba(255,0,0,0.6);
+  
+}   
+}
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+/*====================STYLE dùng cho thẻ bài=============================*/
+
+.bc
+ /* giữ nguyên các style cũ */
+  background-color: #f0f8ff; /* fallback nếu ảnh không load */
+  border: 2px solid #1976d2;
+  border-radius: 12px;
+  padding: 30px; /* tăng padding cho không gian chữ rộng hơn */
+  margin: auto; ; /* căn giữa */
+  
+  height: 60%; /* tăng rộng hơn 2 bên */
+ 
+  box-shadow: 0 0 25px rgba(25, 118, 210, 0.7), 0 0 50px rgba(255, 255, 255, 0.2); /* glow lung linh */
+  
+  /* nền ảnh */
+  background-image: url("https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/474095rem/hinh-anh-mat-me-mua-he_044800626.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* thêm hiệu ứng lung linh di chuyển nhẹ */
+  animation: shimmer 6s infinite linear;
+}
+
+/* animation glow nhẹ, lấp lánh */
+@keyframes shimmer {
+  0% { box-shadow: 1 1 25px rgba(25, 118, 210, 0.5), 1 1 50px rgba(255, 255, 255, 0.1); }
+  50% { box-shadow: 1 1 35px rgba(25, 118, 210, 0.7), 1 1 70px rgba(255, 255, 255, 0.3); }
+  100% { box-shadow: 1 1 25px rgba(25, 118, 210, 0.5), 1 1 50px rgba(255, 255, 255, 0.1); }
+}
+  
+
+.bc1 {
+  /* giữ nguyên các style cũ */
+  background-color: #f0f8ff; /* fallback nếu ảnh không load */
+  border: 2px solid #1976d2;
+  border-radius: 12px;
+  padding: 30px; /* tăng padding cho không gian chữ rộng hơn */
+  margin: auto; /* căn giữa */
+  
+  
+  box-shadow: 0 0 25px rgba(25, 118, 210, 0.7), 0 0 50px rgba(255, 255, 255, 0.2); /* glow lung linh */
+  
+  
+  /* nền ảnh */
+  background-image: url("https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/474095rem/hinh-anh-mat-me-mua-he_044800626.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* thêm hiệu ứng lung linh di chuyển nhẹ */
+  animation: shimmer 6s infinite linear;
+}
+
+/* animation glow nhẹ, lấp lánh */
+@keyframes shimmer {
+  0% { box-shadow: 0 0 25px rgba(25, 118, 210, 0.5), 0 0 50px rgba(255, 255, 255, 0.1); }
+  50% { box-shadow: 0 0 35px rgba(25, 118, 210, 0.7), 0 0 70px rgba(255, 255, 255, 0.3); }
+  100% { box-shadow: 0 0 25px rgba(25, 118, 210, 0.5), 0 0 50px rgba(255, 255, 255, 0.1); }
+}
+
+  
+  
+  /*==================chỉnh font chữ sự kiện xảy ra================*/
+.bc1 h2  {                          /* tiêu đề bên trong */
+
+text-align: center;
+  margin-top: 0;
+  margin-bottom: 15px;
+   font-style: italic;      /* nghiêng nhẹ cho mềm mại */
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.8); /* giúp chữ nổi trên nền */
+  font-size: 2vw;       /* tiêu đề sỰ KIỆN XẢY RA */
+  font-weight: bold;     /* in đậm */
+  text-align: center;    /* căn giữa cho đẹp */
+  color: #1E3A8A;        /* xanh đậm cho nổi bật */
+}
+
+
+
+
+/*============nút bên trong thông báo của thẻ bài =======*/
+#eventBoard button {
+  font-size: 1vw;        /*========================kích thước nút trong thông báo thẻ bài ======================*/ 
+  font-weight: bold;       
+  padding: 10px 20px;      
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff); /* xanh biển chuyển màu */
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* bóng ảo */
+  transition: all 0.3s ease-in-out;
+}
+
+#eventBoard button:hover {
+  transform: scale(1.08);   /* phóng to nhẹ khi hover */
+  background: linear-gradient(135deg, #ff512f, #dd2476); /* đổi sang hồng cam rực rỡ */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+#eventBoard button:active {
+  transform: scale(0.95);  /* nhấn thì tụt xuống */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+/*============================chữ số lượng cổ phiếu mua===============*/
+#eventBoard input {
+  font-size: 1vw; 
+  padding: 8px 12px;
+  margin: 6px;
+  border-radius: 8px;
+  border: 2px solid #0072ff;
+  outline: none;
+  transition: 0.3s;
+}
+
+#eventBoard input:focus {
+  border-color: #dd2476; /* viền chuyển màu khi focus */
+  box-shadow: 0 0 10px rgba(221, 36, 118, 0.6);
+}
+
+
+//======================KÉT QUẢ XÚC XẮC=========//
+//======================KÉT QUẢ XÚC XẮC=========//
+//======================KÉT QUẢ XÚC XẮC=========//
+//======================KÉT QUẢ XÚC XẮC=========//
+//======================KÉT QUẢ XÚC XẮC=========//
+//======================KÉT QUẢ XÚC XẮC=========//
+
+.b5 {
+  margin-top: 10px;
+  vertical-align: top;
+  padding-top: 1px;
+  color: #e0e0e0; 
+  border-radius: 50px; 
+  border: 2px solid #1976d2;
+  background: linear-gradient(135deg, #bbdefb, #e3f2fd);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+
+
+/*=================================chỉnh font hộp kết quả gieo xúc======================*/
+.b3 {
+  margin-top: 40px; /*=============khoảng cách hộp với chữ play ===*/
+  padding: 15px;
+  border: 5px solid #8b4513;
+  border-radius: 50px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+/*=================================chỉnh font chữ  kết quả gieo xúc======================*/
+.diceTitle {
+  font-size: 1vw;
+  font-style: italic; 
+  font-weight: bold;
+  color: #ffea00; /* vàng sáng */
+  margin-top: 20px;
+
+  /* glow mạnh hơn */
+  text-shadow: 
+     0 0 4px #8b4513,
+     0 0 8px #8b4513,
+     0 0 12px #8b4513;
+
+  animation: neonGlowBrown 0.8s linear infinite alternate; /* nhanh hơn và nhấp nháy đều */
+}
+
+@keyframes neonGlowBrown {
+  0% {
+    text-shadow:
+      0 0 2px #8b4513,
+      0 0 4px #8b4513,
+      0 0 6px #8b4513;
+  }
+  25% {
+    text-shadow:
+      0 0 6px #8b4513,
+      0 0 10px #8b4513,
+      0 0 16px #8b4513;
+  }
+  50% {
+    text-shadow:
+      0 0 8px #8b4513,
+      0 0 14px #8b4513,
+      0 0 20px #8b4513;
+  }
+  75% {
+    text-shadow:
+      0 0 6px #8b4513,
+      0 0 12px #8b4513,
+      0 0 18px #8b4513;
+  }
+  100% {
+    text-shadow:
+      0 0 2px #8b4513,
+      0 0 4px #8b4513,
+      0 0 6px #8b4513;
+  }
+}
+
+
+/*=======================chỉnh chữ chưa có kết quả=================*/
+
+.b4 {
+  
+  border: 12px dashed #1565C0; /* viền xanh da trời đậm */
+  border-radius: 50px;
+  padding: 30px;
+  
+  text-align: center;
+  font-style: italic;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  box-shadow: 0 0 25px #2196F3, 0 0 50px #42A5F5 inset;
+  animation: borderGlow 3s ease-in-out infinite alternate;
+}
+
+/* 💛 Chữ vàng neon lung linh, có sóng nhẹ */
+.b4 span {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2vw;
+  color: #ffea00; /* vàng neon */
+  letter-spacing: 3px;
+  text-shadow:
+    0 0 10px #ffea00,
+    0 0 20px #FFD700,
+    0 0 40px #FFF176,
+    0 0 60px #FFEB3B;
+  animation:
+    glowText 2s ease-in-out infinite alternate,
+    waveText 3s ease-in-out infinite;
+}
+
+/* ✨ Chữ phát sáng “thở” */
+@keyframes glowText {
+  0% {
+    text-shadow:
+      0 0 10px #FFD700,
+      0 0 20px #FFEA00,
+      0 0 30px #FFF176;
+  }
+  100% {
+    text-shadow:
+      0 0 20px #FFEB3B,
+      0 0 40px #FFF59D,
+      0 0 60px #FFEA00;
+  }
+}
+
+/* 🌊 Hiệu ứng uốn lượn như sóng nước */
+@keyframes waveText {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-5px); }
+  75% { transform: translateY(5px); }
+}
+
+  
+/*====================bàn gieo xúc xắc=============================*/
+
+.board {
+  display: grid; /* đây mới là container grid */
+  grid-template-columns: repeat(8, 1fr); /* 8 ô ngang */
+  gap: 15px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 10px solid #FFF176;
+  border-radius: 50px;
+  min-height: 400px;
+  padding: 15px;
+}
+
+.cell {
+  width: 90%;
+  height: 60%;
+  border: 2px solid #ccc;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-align: center;
+  font-size: 1.1vw;
+  color:#0000FF
+
+  /* ảnh động làm nền */
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  
+}
+
+
+
+/*======================chữ biến động thị trường======================*/
+.card {
+  font-size: 1.5vw;           /* tăng kích thước chữ mua cổ phiếu  */
+  font-weight: bold;          /* in đậm */
+  color: #ff4500;             /* màu nổi bật */
+  background-color: #fffacd;  /* nền vàng nhạt */
+  padding: 10px 15px;
+  font-style: italic;      /* nghiêng nhẹ cho mềm mại */
+  border: 2px solid #ff4500; /* viền nổi bật */
+  border-radius: 8px;
+  text-align: center;
+  margin: 10px 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+
+/*====================hộp thông báo bên trong thẻ bài=============================*/
+
+/*====================hộp thông báo bên trong thẻ bài=============================*/
+
+/*====================hộp thông báo bên trong thẻ bài=============================*/
+
+/*====================hộp thông báo bên trong thẻ bài=============================*/
+
+/*====================hộp thông báo bên trong thẻ bài=============================*/
+
+
+#eventBoard {
+  font-size: 1.4vw;    /*===================cỡ chữ thông báo trong thẻ bài===========================*/
+  font-family: 'Times New Roman', serif; 
+  color: #FFD700; /* chữ vàng */
+  font-weight: 600;        
+  font-style: italic;      
+  text-align: center;  
+  line-height: 1.6;     
+  letter-spacing: 1px;     
+  
+  padding: 20px;           
+  border: 2px solid #FFD700; /* viền vàng */
+  border-radius: 15px;      
+  
+  background-image: url("https://m.yodycdn.com/products/hinhanhmuathu8_m2ld1t2co7fe2jvjryd.jpg");
+  background-size: cover;
+  background-position: center;
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.8), 0 0 60px rgba(255,215,0,0.5);
+  text-shadow: 0 0 15px #FFD700, 0 0 30px #FFD700, 0 0 45px #FFD700;
+
+  animation: neonGlow 1.5s infinite alternate; /* nhanh và rõ hơn */
+  transition: all 0.3s ease; 
+}
+
+#eventBoard:hover {
+  transform: scale(1.05);   
+  box-shadow: 0 0 40px rgba(255,215,0,1), 0 0 80px rgba(255,215,0,0.7);
+}
+
+@keyframes neonGlow {
+  0% {
+    box-shadow: 0 0 20px rgba(255,215,0,0.7), 0 0 40px rgba(255,215,0,0.4);
+    text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700, 0 0 30px #FFD700;
+  }
+  25% {
+    box-shadow: 0 0 35px rgba(255,215,0,1), 0 0 70px rgba(255,215,0,0.7);
+    text-shadow: 0 0 25px #FFD700, 0 0 50px #FFD700, 0 0 75px #FFD700;
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255,215,0,0.8), 0 0 60px rgba(255,215,0,0.5);
+    text-shadow: 0 0 15px #FFD700, 0 0 30px #FFD700, 0 0 45px #FFD700;
+  }
+  75% {
+    box-shadow: 0 0 40px rgba(255,215,0,1), 0 0 80px rgba(255,215,0,0.8);
+    text-shadow: 0 0 30px #FFD700, 0 0 60px #FFD700, 0 0 90px #FFD700;
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(255,215,0,0.7), 0 0 40px rgba(255,215,0,0
+
+
+
+ /*====================kết thúc style=============================*/
+ /*====================kết thúc style=============================*/
+ /*====================kết thúc style=============================*/
+ /*====================kết thúc style=============================*/
+ /*====================kết thúc style=============================*/
+ /*====================kết thúc style=============================*/
+/*====================kết thúc style=============================*/
+/*====================kết thúc style=============================*/
+    </style>
+</head>
+
+
+
+
+<!=========================chèn DIV VÀO BODY ==========================>
+
+<body>
+
+
+<!-- ===================== KHỐI B: TIÊU ĐỀ + NGÂN HÀNG ===================== -->
+<div class="B">
+
+  <!-- KHỐI TRÁI: TIÊU ĐỀ TRANG -->
+  <div class="boq1">
+    <h1 class="highlight-title">Học cách ra quyết định</h1>
+    <div class="boq2">
+      <h4 class="highlight-title">$Chúc bạn may mắn$</h4>
+    </div>
+  </div>
+
+  <!-- KHỐI PHẢI: NGÂN HÀNG TIẾT KIỆM -->
+  <div class="kkk">
+    <h2>🏦 NGÂN HÀNG TIẾT KIỆM</h2>
+
+    <div class="kkk2">
+
+      <!-- GỬI TIỀN -->
+      <div class="bank-box">
+        <label><b>Gửi tiết kiệm:</b></label><br>
+        <select id="depositPercent" class="b2" onchange="this.blur()">
+  <option value="" disabled selected>Chọn % gửi</option>
+  <option value="10">10%</option>
+  <option value="20">20%</option>
+  <option value="50">50%</option>
+  <option value="70">70%</option>
+  <option value="90">90%</option>
+</select>
+
+        <br><br>
+        <button class="kkk-button" onclick="depositToBank()">📥 GỬI TIỀN</button>
+      </div>
+
+      <!-- RÚT TIỀN -->
+      <div class="bank-box">
+        <label><b>Rút tiết kiệm:</b></label><br>
+       <select id="withdrawPercent" class="b2" onchange="this.blur()">
+  <option value="" disabled selected>Chọn % rút</option>
+  <option value="10">10%</option>
+  <option value="20">20%</option>
+  <option value="50">50%</option>
+  <option value="70">70%</option>
+  <option value="90">90%</option>
+</select>
+        <br><br>
+        <button class="kkk-button" onclick="withdrawFromBank()">📤 RÚT TIỀN</button>
+      </div>
+
+    </div>
+
+    <!-- Thông tin số dư -->
+ <div class="PPP" id="PPP">
+</div>
+
+
+  </div>
+</div>
+<!-- ===================== HẾT KHỐI B ===================== -->
+
+
+<!====================div dùng cho tiêu đề trang=============================>
+<!====================div dùng cho tiêu đề trang=============================>
+<!====================div dùng cho tiêu đề trang=============================>
+<!====================div dùng cho tiêu đề trang=============================>
+<!====================div dùng cho tiêu đề trang=============================>
+
+
+
+<div class="A">
+ <!=================================================================================>
+
+<!====================BODY dùng cho reset+play=============================>
+ <div class="b1">
+    <button class="b2" onclick="resetGame()">🔄 RESET GAME</button><br>
+    <label><strong>Chọn nghề nghiệp:</strong></label><br>
+    <button class="b2" onclick="selectRandomCharacter()">🎲 Chọn Nhân Vật</button><br>
+    <label><strong>Nhấn PLAY để bắt đầu:</strong></label><br>
+    <button class="b2" onclick="rollDice()">🎲 PLAY</button>
+    
+   
+    <div class="b5">
+
+        <div class="b3">
+    <h3 class="diceTitle">🎲 Kết quả gieo xúc xắc</h3><br><br>
+    <div class="b4" id="diceResult">Chưa có kết quả</div>
+  </div>
+   </div>
+  
+  <div class="eventDetail"></div>
+
+  
+     
+  </div>
+  
+  
+  
+  <!====================BODY dùng cho DIV=============================>
+<div class="bc">
+    <div class="bc1">
+          <h2>^*^Sự kiện xảy ra^*^</h2>
+           <div class="bc2">
+         <div class="eventBoard" id="eventBoard">
+         </div>
+                  </div>
+                  </div>
+                  </div>
+
+                  
+
+    
+  
+  <!====================BODY dùng cho bản tài chính=============================>
+  
+   
+<div class="c1">              <! hộp to đùng bên >
+  <h3>📊 Bảng tài chính</h3>
+  <div class="c2"> 
+        
+      <div class="c3">    <! nội dung chữ>
+      <ul>
+        <li>Thu nhập: <span id="income">$0.00</span></li>
+        <li>Chi phí: <span id="expense">$0.00</span></li>
+        <li>Dòng tiền: <span id="cashflow">$0.00</span></li>
+      </ul>
+      </div>
+
+    <div class="c3">
+      <ul>
+        <li>Tiền mặt: <span id="cash">$0.00</span></li>
+        <li>Tài sản: <span id="assets">$0.00</span></li>
+        <li>Nợ: <span id="debt">$0.00</span></li>
+      </ul>
+    </div>
+
+    <div class="c3">
+      <ul>
+        <li>Số vợ: <span id="wifeCount">0</span></li>
+        <li>Số con: <span id="childCount">0</span></li>
+      </ul>
+    </div>
+
+  <div class="c3">
+  <ul>
+    <li>Cổ phiếu: <span id="portfolio">$0.00</span></li>
+    <li>Bất động sản: <span id="realEstateList">$0.00</span></li>
+  </ul>
+</div>
+    
+    <div class="c3">
+      <ul>
+        <li>Nghiệp thiện: <span id="goodKarma">0</span></li>       
+        <li>Nghiệp ác: <span id="badKarma">0</span></li>
+      </ul>
+    </div>
+    
+    
+  </div>
+</div>
+<!===================================================================================>
+</div>
+
+
+
+<!===================================================================================>
+
+<!-- Bàn chơi -->
+  <div class="board" id="gameBoard"></div>
+  <div id="childActionArea"></div>
+<!===================================================================================>
+
+
+   
+
+    <!-- Nơi chèn JavaScript -->
+   
+       <script>
+  
+   //=============================KHAI BÁO BIẾN LET/ CONST==============================//
+   
+   
+   
+    // ==== NHÂN VẬT  ====
+    const characters = {
+  engineer: { name: "Kỹ sư", income: 10000, expense: 3000, cash: 5000, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  doctor:   { name: "Bác sĩ", income: 13000, expense: 9000, cash: 3000, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  teacher:  { name: "Giáo viên", income: 8000, expense: 2500, cash: 2000, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  lawyer:   { name: "Luật sư", income: 7500, expense: 3500, cash: 4000, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  sales:    { name: "Quản lý bán hàng", income: 16000, expense: 4000, cash: 3500, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  mechanic: { name: "Thợ sửa xe", income: 7500, expense: 2000, cash: 1500, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  pilot:    { name: "Phi công", income: 10000, expense: 7500, cash: 4500, incomePassive: 0, assets: { stocks: [], realEstate: [] } },
+  artist:   { name: "Nghệ sĩ tự do", income: 9500, expense: 1000, cash: 2500, incomePassive: 0, assets: { stocks: [], realEstate: [] } }
+};
+
+
+
+
+
+    //=============================KHAI BÁO TÊN Ô=================================//
+    
+    const boardCells = [
+    "Lương", "Giao dịch nhỏ", "Bị lừa", "Ly hôn", "Chi phí hàng ngày", "Công việc mới",
+     "Thị trường","Giao dịch nhỏ", "Từ thiện",
+      "Thị trường", "Được bo", "Giao dịch nhỏ",  "Cơ hội", "Sa thải",
+       "Tai nạn", "Bệnh tật", "Chi phí hàng ngày", "Lương", "Con bỏ nhà đi", "Tai nạn", "Sinh con", "Giao dịch nhỏ",
+        "Thị trường","Lấy vợ", "Học phí", "Cơ hội", "Chi phí hàng ngày",
+         "Ngân hàng","Nhặt được", "Thị trường", "Giao dịch lớn", "Cơ hội"];
+
+
+
+//=============================KHAI BÁO BIẾN ================================//
+
+
+//=============================GIAO DỊCH ========================//
+    const smallDeals = [
+      { id: "ABC", name: " ABC", price: 40 },
+      { id: "XYZ", name: " XYZ", price: 12 },
+      { id: "DEF", name: " DEF", price: 300 }
+    ];
+
+    const bigDeals = [
+      { id: "HOM", name: "Bất động sản HOMES", price: 20000, rent: 400 },
+      { id: "BUS", name: "Doanh nghiệp nhỏ", price: 100000, rent: 1500 },
+      { id: "APT", name: "Chung cư cao cấp", price: 75000, rent: 1200 }
+    ];
+
+ 
+    let playerPosition = 0;
+    let currentCharacter = null;
+    let expenses = [];
+    
+
+
+
+
+//=============================KHAI BÁO HÀM FUNCTION=================================//
+
+
+//=========hàm random nhân vật=======//
+//===========================function thẻ bài============================//
+function selectRandomCharacter() {
+  const keys = Object.keys(characters);
+  const randomKey = keys[Math.floor(Math.random() * keys.length)];
+  currentCharacter = JSON.parse(JSON.stringify(characters[randomKey])); // deep copy
+  playerPosition = 0; // reset vị trí
+  updateFinance();
+  createBoard();
+
+  // 🟢 thêm thông báo vào eventBoard
+  document.getElementById("eventBoard").innerHTML =
+  `<div class="jobResult"><strong>Bạn đã chọn nghề:</strong><br>
+  ${currentCharacter.name}
+  </div>
+
+  `;
+}
+
+
+
+    // ==== HIỆN BẢNG TÀI CHÍNH ====
+    function updateFinance() {
+  if (!currentCharacter) return;
+
+  const cashflow = (currentCharacter.income || 0) + (currentCharacter.incomePassive || 0) - (currentCharacter.expense || 0);
+
+  document.getElementById("income").innerText = "$" + formatMoney(
+    (currentCharacter.income || 0) + (currentCharacter.incomePassive || 0)
+);
+document.getElementById("expense").innerText = "$" + formatMoney(currentCharacter.expense || 0);
+document.getElementById("cashflow").innerText = "$" + formatMoney(cashflow || 0);
+document.getElementById("cash").innerText = "$" + formatMoney(currentCharacter.cash || 0);
+
+  const totalDebt = Object.values(currentCharacter.liabilities || {}).reduce((a, b) => a + (b || 0), 0);
+ document.getElementById("debt").innerText = "$" + formatMoney(totalDebt || 0);
+document.getElementById("assets").innerText = "$" + formatMoney(calcAssets() || 0);
+
+  // ==== Thêm số vợ và số con ====
+  document.getElementById("wifeCount").innerText = currentCharacter.hasWife ? 1 : 0;
+  document.getElementById("childCount").innerText = currentCharacter.hasChild ? 1 : 0;
+
+  // ==== Thêm nghiệp thiện & nghiệp ác ====
+  document.getElementById("goodKarma").innerText = currentCharacter.goodKarma || 0;
+  document.getElementById("badKarma").innerText = currentCharacter.badKarma || 0;
+
+  updateStockDropdown();
+  updateRealEstateDropdown();
+}
+
+    function calcAssets() {
+      if (!currentCharacter) return 0;
+      let stockVal = (currentCharacter.assets.stocks || []).reduce((sum,s)=> sum + (s.qty||0) * (s.price||0),0);
+      let estateVal = (currentCharacter.assets.realEstate || []).reduce((sum,e)=> sum + (e.value||0),0);
+      return stockVal + estateVal;
+    }
+
+    function updateCash(amount) {
+      if (!currentCharacter) return;
+      currentCharacter.cash = (currentCharacter.cash || 0) + amount;
+      updateFinance();
+    }
+
+    // ==== BOARD RENDER ====
+    function createBoard() {
+      const board = document.getElementById("gameBoard");
+      board.innerHTML = "";
+      boardCells.forEach((cell, index) => {
+        const div = document.createElement("div");
+        div.className = "cell";
+        div.innerText = cell;
+        if (index === playerPosition) div.classList.add("active");
+        board.appendChild(div);
+      });
+    }
+
+    //=================================== ==== XÚC XẮC ==================//
+  function rollDice() {
+  if (!currentCharacter) {
+    alert("Bạn phải nhấn nút 🎲 CLICK Người bạn tin tưởng để chọn nghề nghiệp trước!");
+    return;
+  }
+
+  // Tung xúc xắc
+  const roll = Math.floor(Math.random() * 6) + 1;
+  playerPosition = (playerPosition + roll) % boardCells.length;
+  const currentCell = boardCells[playerPosition];
+
+  // Hiển thị kết quả
+  document.getElementById("diceResult").innerHTML = `
+    <p class="eventDetail">Bạn gieo được: <strong>${roll}</strong></p>
+    <p class="eventDetail">➡️ Vị trí hiện tại: <span class="cellNum">${currentCell}</span></p>
+  `;
+
+  // Nếu có vợ, xử lý bonus
+  if (currentCharacter.hasWife) {
+    if (currentCharacter.wifeBonusActive) {
+      // Sau khi đã cưới và qua 1 lượt, bắt đầu cộng tiền vợ đều đặn
+      updateCash(currentCharacter.wifeBonus);
+      document.getElementById("eventBoard").innerHTML +=
+        `💖 Vợ bạn gửi $${formatMoney(currentCharacter.wifeBonus)} tiền tiết kiệm 💕<br>`;
+    } else {
+      // Lượt đầu sau khi cưới: kích hoạt hiệu lực từ lượt sau
+      currentCharacter.wifeBonusActive = true;
+    }
+  }
+
+ // Nếu có con, xử lý chi phí nuôi con
+if (currentCharacter.hasChild) {
+  if (currentCharacter.childExpenseActive) {
+    // Sau khi đã sinh con và qua 1 lượt, bắt đầu trừ chi phí nuôi con đều đặn
+    const childCost = currentCharacter.childExpense || 20;
+    currentCharacter.expense += childCost;
+
+    document.getElementById("eventBoard").innerHTML +=
+      `👶 Mỗi lượt bạn phải chi thêm $${formatMoney(childCost)} để nuôi con.<br>`;
+  } else {
+    // Lượt đầu sau khi sinh con: kích hoạt hiệu lực từ lượt sau
+    currentCharacter.childExpenseActive = true;
+  }
+}
+
+    // 🔁 TỰ ĐỘNG QUẢN LÝ TIỀN MẶT
+  // ============================
+
+  const cash = currentCharacter.cash || 0;
+  const saving = currentCharacter.saving || 0;
+
+  // 1️⃣ Nếu tiền mặt > 1200 → tự động gửi 90%
+  if (cash > 1200) {
+    const amountToDeposit = cash * 0.9;
+    currentCharacter.cash -= amountToDeposit;
+    currentCharacter.saving = saving + amountToDeposit;
+
+    document.getElementById("eventBoard").innerHTML +=
+      `🏦Tự động gửi 90% TIỀN MẶT vào ngân hàng =<br> $${formatMoney(amountToDeposit)}  <br>`;
+  }
+
+  // 2️⃣ Nếu tiền mặt < 1000 → tự động rút 10% tiết kiệm
+  else if (cash < 1000 && saving > 0) {
+    const amountToWithdraw = saving * 0.1;
+    currentCharacter.saving -= amountToWithdraw;
+    currentCharacter.cash += amountToWithdraw;
+
+    document.getElementById("eventBoard").innerHTML +=
+      `💰 Tự động rút từ ngân hàng 10%  = <br>$${formatMoney(amountToWithdraw)} <br>`;
+  }
+  
+  if (PPP) {
+    PPP.innerHTML = ""; // xóa hết thông báo cũ
+    const p = document.createElement("p");
+    p.innerText = `Số dư: $${formatMoney(currentCharacter.saving)}`;
+    p.style.color = "#1565c0";
+    p.style.fontWeight = "bold";
+    PPP.appendChild(p);
+}
+
+  // Vẽ lại bàn và xử lý sự kiện
+  createBoard();
+  drawCard(currentCell);
+
+}
+
+
+
+//============================hàm đổi ảnh mỗi khi reset game===============//
+// Mảng chứa các ảnh nền bạn muốn random
+const backgrounds = [
+  "url('https://picsum.photos/500/300?random=1')",
+  "url('https://picsum.photos/500/300?random=2')",
+  "url('https://picsum.photos/500/300?random=3')",
+  "url('https://picsum.photos/500/300?random=4')",
+  "url('https://picsum.photos/500/300?random=5')"
+];
+
+// Hàm đổi nền ngẫu nhiên
+function setRandomBackground() {
+  const boq1 = document.getElementById("gameBoard");
+  const randomIndex = Math.floor(Math.random() * backgrounds.length);
+  boq1.style.backgroundImage = backgrounds[randomIndex];
+}
+
+// Gọi ngay khi load trang
+window.onload = setRandomBackground;
+
+// Nếu muốn đổi nền mỗi lần reset
+function resetGame() {
+  // ...code reset khác...
+  setRandomBackground();
+}
+
+//==========================KHAI BÁO HÀM FUNCTION RESET GAME==========================//
+function addEvent(message) {
+  const eventBoard = document.getElementById("eventBoard");
+  const div = document.createElement("div");
+  div.className = "eventCell";
+  div.innerText = message;
+  eventBoard.appendChild(div);
+  
+  // Tùy chọn: cuộn xuống cuối khi có nhiều event
+  eventBoard.scrollTop = eventBoard.scrollHeight;
+}
+
+
+
+
+//==========================KHAI BÁO HÀM FUNCTION RESET GAME==========================//
+   function resetGame() {
+    // ---------------------------
+    // 🔹 Reset biến toàn cục
+    // ---------------------------
+    playerPosition = 0;
+    extraDiceIncome = 0;
+    expenses = [];
+    
+    // Nếu currentCharacter còn tồn tại, reset dữ liệu trong object trước khi null
+    if (currentCharacter) {
+        currentCharacter.saving = 0;
+        currentCharacter.expense = 0;
+        currentCharacter.income = 0;
+    }
+    currentCharacter = null;
+
+    // ---------------------------
+    // 🔹 Reset các thẻ DOM
+    // ---------------------------
+    // Xóa tất cả <p> trong kkk nếu tồn tại
+    let kkkElement = document.getElementById("kkk");
+    if (kkkElement) {
+        kkkElement.querySelectorAll("p").forEach(p => p.remove());
+    }
+
+    // Reset trạng thái ngân hàng
+    let bankStatus = document.getElementById("bankStatus");
+    if (bankStatus) bankStatus.innerHTML = "📊 Chưa có giao dịch";
+
+    // Reset các bảng và hiển thị số liệu
+    const idsToReset = [
+        "gameBoard",
+        "eventBoard",
+        "portfolio",
+         "PPP",
+        "realEstateList"
+    ];
+    idsToReset.forEach(id => {
+        let el = document.getElementById(id);
+        if (el) el.innerHTML = "";
+    });
+
+    const textIdsToZero = [
+        "diceResult",
+        "income",
+        "expense",
+        "cashflow",
+        "cash",
+        "assets",
+        "debt"
+    ];
+    textIdsToZero.forEach(id => {
+        let el = document.getElementById(id);
+        if (el) el.innerText = (id === "diceResult") ? "" : "$0";
+    });
+
+    // Reset dropdown % gửi/rút
+    let depositSelect = document.getElementById("depositPercent");
+    if (depositSelect) depositSelect.selectedIndex = 0;
+
+    let withdrawSelect = document.getElementById("withdrawPercent");
+    if (withdrawSelect) withdrawSelect.selectedIndex = 0;
+
+    // Reset dropdown chọn nhân vật
+    let charSelect = document.getElementById("characterSelect");
+    if (charSelect) charSelect.selectedIndex = 0;
+
+    // ---------------------------
+    // 🔹 Reset các input, checkbox nếu có
+    // ---------------------------
+    document.querySelectorAll("input[type='checkbox'], input[type='radio']").forEach(input => {
+        input.checked = false;
+    });
+
+    console.log("✅ Game đã được reset hoàn toàn!");
+}
+
+
+ //=============================THÊM CASE VÀO ĐÂY=================================//
+
+    
+    
+    function drawCard(type) {
+      if (!currentCharacter) return;
+      let cardHTML = "";
+      switch(type) {
+ //==========================CASE LƯƠNG=================================//     
+      case "Lương":
+  // Khởi tạo mặc định nếu chưa có
+  currentCharacter.income = Number(currentCharacter.income) || 0;
+  currentCharacter.expense = Number(currentCharacter.expense) || 0;
+  currentCharacter.incomePassive = Number(currentCharacter.incomePassive) || 0;
+
+  // Tăng lương cơ bản
+  currentCharacter.income += 200;
+
+  let paycheck = currentCharacter.income - currentCharacter.expense + currentCharacter.incomePassive;
+  cardHTML = `Nhận lương: +$${formatMoney(paycheck)} (Lương cơ bản đã tăng +200$)`;
+
+
+  updateCash(paycheck);
+  break;
+
+//===========================CASE GIAO DỊCH NHỎ========================================//  
+     case "Giao dịch nhỏ":
+  const chosenSmall = pickRandom(smallDeals);
+
+  // --- Biến động giá (giống thị trường) ---
+  let changePercent = (Math.floor(Math.random() * 61) - 30) / 100;
+  let oldPrice = chosenSmall.price;
+  chosenSmall.price = Math.max(1, Math.round(chosenSmall.price * (1 + changePercent)));
+
+  
+
+  // --- Cập nhật giá cổ phiếu đã sở hữu ---
+  let ownedStock = currentCharacter.assets.stocks.find(s => s.symbol === chosenSmall.id);
+  if (ownedStock) ownedStock.price = chosenSmall.price;
+
+  // --- UI ---
+  cardHTML = `
+    <p>Cơ hội đầu tư: <br>${chosenSmall.name} từ ${oldPrice}$ → ${chosenSmall.price}$/cổ phiếu</p>
+    <button onclick="skipDeal()">Bỏ qua</button><br><br>
+    <label>Mua cổ phiếu:</label>
+    <input type="number" id="buyQuantity" placeholder="Số lượng" min="1">
+    <button onclick="buyStock('${chosenSmall.id}', ${chosenSmall.price}, '${chosenSmall.name}')">Mua</button><br>
+    <label>Bán cổ phiếu:</label>
+    <select id="stockSelect"></select>
+    <input type="number" id="sellQuantity" placeholder="Số lượng" min="1">
+    <button onclick="sellStock()">Bán</button>
+  `;
+  updateStockDropdown();
+  break;
+
+//=====================GIAO DỊCH LỚN======================================//  
+       case "Giao dịch lớn":
+  const chosenBig = pickRandom(bigDeals);
+
+  // --- Biến động giá ---
+  let changePercentBig = (Math.floor(Math.random() * 41) - 20) / 100;
+  let oldValue = chosenBig.price;
+  chosenBig.price = Math.max(1000, Math.round(chosenBig.price * (1 + changePercentBig)));
+
+  
+
+  // --- Nếu người chơi có BĐS này ---
+  let ownedEstate = currentCharacter.assets.realEstate.find(e => e.symbol === chosenBig.id);
+  if (ownedEstate) ownedEstate.value = chosenBig.price;
+
+  // --- UI ---
+  cardHTML = `
+    <p>Cơ hội lớn: ${chosenBig.name} — ${oldValue}$ → ${chosenBig.price}$, thuê +${chosenBig.rent}$/tháng</p>
+    <button onclick="skipDeal()">Bỏ qua</button><br><br>
+    <label>Mua bất động sản:</label>
+    <input type="number" id="buyQuantity" placeholder="Số lượng" min="1">
+    <button onclick="buyRealEstate('${chosenBig.id}', '${chosenBig.name}', ${chosenBig.price}, ${chosenBig.rent})">Mua</button><br><br>
+    <label>Bán bất động sản:</label>
+    <select id="realEstateSelect"></select>
+    <input type="number" id="sellQuantity" placeholder="Số lượng" min="1">
+    <button onclick="sellRealEstate()">Bán</button>
+  `;
+  updateRealEstateDropdown();
+  break;
+   //=====================ĐƯỢC BOA======================================//       
+      case "Được bo":
+  // Cộng thêm 5000 tiền mặt cho người chơi
+  updateCash(5000);
+
+  document.getElementById("eventBoard").innerHTML = `
+    Bạn được boa <b style="color: #ff073a; text-shadow: 0 0 5px #ff073a, 0 0 10px #ff073a;">$5.000</b>! 💸  
+    Vận may không báo trước, nhưng ai mà từ chối được, đúng không? 😉
+  `;
+
+  updateFinance();
+  return;
+    
+                    
+//===========================CHI PHÍ HÀNG NGÀY==================================//  
+       case "Chi phí hàng ngày":
+  // Các mức chi phí ngẫu nhiên, tối đa 10.000
+  const possibleCosts = [200, 500, 1000, 1500, 2000, 3000, 5000, 7000, 10000];
+  let cost = possibleCosts[Math.floor(Math.random() * possibleCosts.length)];
+
+  cardHTML = `💸 Chi phí hàng ngày: -$${formatMoney(cost)}`;
+  updateCash(-cost);
+  break;
+
+          
+          //===========================HỌC PHÍ==================================//
+          
+          case "Học phí":
+  if (!currentCharacter) break;
+
+  // Trừ 5% tiền mặt
+  const tuitionPercent = 5;
+  const tuitionAmount = Math.round((currentCharacter.cash || 0) * (tuitionPercent / 100));
+
+  // Trừ tiền mặt
+  updateCash(-tuitionAmount);
+
+  // Hiển thị thông báo
+  cardHTML = `<div class="card">Bạn phải đóng học phí! Mất ${tuitionPercent}% tiền mặt (~$${tuitionAmount}) 🎓</div>`;
+  break;
+
+          
+          
+         
+//===========================THỊ TRƯỜNG=======================================//  
+        case "Thị trường":
+  // Random chọn loại sự kiện: stock hoặc real estate
+  let typeChoice = Math.random() < 0.5 ? "stock" : "realEstate";
+
+  if (typeChoice === "stock") {
+    // --- CỔ PHIẾU ---
+    let chosenStock = pickRandom(smallDeals);
+    // Tăng/giảm ngẫu nhiên từ -30% đến +30%
+    let changePercent = (Math.floor(Math.random() * 61) - 30) / 100;
+    let oldPrice = chosenStock.price;
+    chosenStock.price = Math.max(1, Math.round(chosenStock.price * (1 + changePercent)));
+    
+    // Cập nhật giá trong mảng smallDeals
+// --- CẬP NHẬT GIÁ CỔ PHIẾU TRONG THỊ TRƯỜNG ---
+let dealIndex = smallDeals.findIndex(s => s.id === chosenStock.id);
+if (dealIndex !== -1) smallDeals[dealIndex].price = chosenStock.price;
+
+
+    
+
+    cardHTML = `<h3>📉📈 Thị trường biến động</h3>
+      <p>Cổ phiếu ${chosenStock.name}: ${oldPrice}$ → ${chosenStock.price}$</p>
+      <label>Mua cổ phiếu:</label>
+      <input type="number" id="buyQuantity" placeholder="Số lượng" min="1">
+      <button onclick="buyStock('${chosenStock.id}', ${chosenStock.price}, '${chosenStock.name}')">Mua</button><br><br>
+      <label>Bán cổ phiếu:</label>
+      <select id="stockSelect"></select>
+      <input type="number" id="sellQuantity" placeholder="Số lượng" min="1">
+      <button onclick="sellStock()">Bán</button>
+    `;
+    updateStockDropdown();
+
+  } else {
+    // --- BẤT ĐỘNG SẢN ---
+    let chosenEstate = pickRandom(bigDeals);
+    // Tăng/giảm ngẫu nhiên từ -20% đến +20%
+    let changePercent = (Math.floor(Math.random() * 41) - 20) / 100;
+    let oldValue = chosenEstate.price;
+    chosenEstate.price = Math.max(1000, Math.round(chosenEstate.price * (1 + changePercent)));
+
+   // --- Nếu người chơi đã sở hữu thì cập nhật lại giá trị ---
+let dealIndex = bigDeals.findIndex(e => e.id === chosenEstate.id);
+if (dealIndex !== -1) bigDeals[dealIndex].price = chosenEstate.price;
+
+    
+    
+
+    cardHTML = `<h3>🏠📈 Thị trường biến động</h3>
+      <p>Bất động sản ${chosenEstate.name}: ${oldValue}$ → ${chosenEstate.price}$ (thuê +${chosenEstate.rent}/tháng)</p>
+      <label>Mua Bất động sản:</label>
+      <input type="number" id="buyQuantity" placeholder="Số lượng" min="1">
+      <button onclick="buyRealEstate('${chosenEstate.id}', '${chosenEstate.name}', ${chosenEstate.price}, ${chosenEstate.rent})">Mua</button><br><br>
+      <label>Bán bất động sản:</label>
+      <select id="realEstateSelect"></select>
+      <input type="number" id="sellQuantity" placeholder="Số lượng" min="1">
+      <button onclick="sellRealEstate()">Bán</button>
+    `;
+    updateRealEstateDropdown();
+  }
+  break;
+  
+  
+  
+  
+  //==============================CASE BỆNH TẬT================================//
+  case "Bệnh tật":
+  if (!currentCharacter) break;
+
+  // Tỉ lệ trừ ngẫu nhiên từ 15% đến 40%
+  const minSick = 15;
+  const maxSick = 40;
+  const sickPercent = Math.floor(Math.random() * (maxSick - minSick + 1)) + minSick;
+
+  // Tính số tiền mất
+  const sickAmount = Math.round((currentCharacter.cash || 0) * (sickPercent / 100));
+
+  // Trừ tiền mặt
+  updateCash(-sickAmount);
+
+  // Hiển thị thông báo
+  cardHTML = `<div class="card">Bạn bị bệnh tật! Mất ${sickPercent}% tiền mặt (~$${sickAmount}) 🤒</div>`;
+  break;
+
+
+
+  //==============================CASE NHẶT ĐƯỢC================================//  
+  case "Nhặt được":
+  if (!currentCharacter) break;
+
+  // Chọn phần trăm tăng ngẫu nhiên từ 10% đến 20%
+  const minFound = 10;
+  const maxFound = 20;
+  const foundPercent = Math.floor(Math.random() * (maxFound - minFound + 1)) + minFound;
+
+  // Tính số tiền tăng
+  const foundAmount = Math.round((currentCharacter.cash || 0) * (foundPercent / 100));
+
+  // Cộng tiền mặt
+  updateCash(foundAmount);
+
+  // Hiển thị thông báo
+  cardHTML = `Bạn nhặt được tiền! Tiền mặt tăng ${foundPercent}% (~$${foundAmount}) 💰`;
+  break;
+
+
+
+  
+//==============================CASE NGÂN HÀNG================================//  
+         case "Ngân hàng":
+  if (!currentCharacter) break;
+
+  const cashflow = (currentCharacter.income || 0) + (currentCharacter.incomePassive || 0) - (currentCharacter.expense || 0);
+  let maxLoan = 0;
+
+  if (cashflow > 100,000) maxLoan = 50,000;
+  else if (cashflow > 50,000) maxLoan = 25,000;
+  else if (cashflow > 20,000) maxLoan = 10,000;
+  else if (cashflow > 10,000) maxLoan = 3,000;
+
+  if (maxLoan === 0) {
+    cardHTML = `<h3>🏦 Ngân hàng</h3><p>Bạn chưa đủ tiêu chuẩn.</p>`;
+  } else {
+    cardHTML = `<h3>🏦 Ngân hàng</h3>
+      <p>Dòng tiền hiện tại: $${cashflow}. Bạn có thể vay tối đa $${maxLoan}.</p>
+      <button onclick="takeLoan(${maxLoan})">Vay ngân hàng</button>
+      <button onclick="repayLoan()">Trả nợ ngân hàng</button>`;
+  }
+  break;
+
+
+
+
+//==============================CASE SINH CON======================================//  
+ 
+case "Sinh con":
+  // Nếu có biến đếm số lần tung xúc xắc
+  // Giả sử biến này là currentCharacter.diceCount
+  // (bạn thay bằng tên thật nếu khác)
+  if (currentCharacter.diceCount >= 21) {
+    updateCash(2000);
+    document.getElementById("eventBoard").innerHTML =
+      `🎉 Bạn đã vượt mốc 20 lượt tung xúc xắc! 
+       Nhận thưởng $2000 cho mỗi lượt sau này (hiện tại +$2.000).`;
+  }
+
+  if (currentCharacter.hasChild) {
+    document.getElementById("eventBoard").innerHTML =
+      "Bạn đã có con rồi 👶. Không thể sinh thêm ở đây!";
+    return;
+  }
+
+  // Tạo nội dung thẻ
+  document.getElementById("eventBoard").innerHTML = `
+    <p>Bạn gặp sự kiện <b>Sinh con</b>. Bạn có đồng ý không?</p>
+    <button id="btnChildAccept">Đồng ý</button>
+    <button id="btnChildReject">Từ chối</button>
+  `;
+
+  // Gắn sự kiện sau khi render xong
+  setTimeout(() => {
+    const btnChildAccept = document.getElementById("btnChildAccept");
+    const btnChildReject = document.getElementById("btnChildReject");
+
+    if (btnChildAccept) {
+      btnChildAccept.addEventListener("click", () => {
+        let childCost = 100;   // phí sinh ban đầu
+        let childExpense = 20; // chi phí nuôi con hàng tháng
+
+        if (currentCharacter.cash >= childCost) {
+          updateCash(-childCost);
+          currentCharacter.hasChild = true;
+          currentCharacter.childExpense = childExpense;
+
+          // mỗi lần tung xúc xắc, sẽ bị trừ thêm childExpense
+          currentCharacter.expense = (currentCharacter.expense || 0) + childExpense;
+
+          document.getElementById("eventBoard").innerHTML =
+  `Bạn đã có con 👶 (Trừ $${formatMoney(childCost)} phí sinh ban đầu). 
+   Từ lượt sau, chi phí hàng tháng tăng thêm $${formatMoney(childExpense)}.`;
+
+             
+          updateFinance();
+        } else {
+          document.getElementById("eventBoard").innerHTML =
+            "Bạn không đủ tiền để nuôi con ❌";
+        }
+      });
+    }
+
+    if (btnChildReject) {
+      btnChildReject.addEventListener("click", () => {
+        document.getElementById("eventBoard").innerHTML =
+          "Bạn đã từ chối cơ hội sinh con.";
+      });
+    }
+  }, 0);
+  return;
+  
+  
+  
+//===============================CASE TỪ THIỆN==================================//     
+        case "Từ thiện":
+  cardHTML = `Quyên góp: mất $500 và gieo xúc xắc thêm 1 lần<br>
+              <button onclick="rollDice()">Gieo xúc xắc lần nữa</button>`;
+  updateCash(-500);
+  break;
+
+
+
+
+//===============================CASE con bỏ đi==================================//
+case "Con bỏ nhà đi":
+  if (!currentCharacter.hasChild) {
+    document.getElementById("eventBoard").innerHTML =
+      "Con bạn bỏ nhà đi chưa 😊😅";
+    return;
+  }
+
+  // Reset toàn bộ trạng thái liên quan đến con
+  currentCharacter.hasChild = false;
+  currentCharacter.childExpense = 0;
+
+  // Giảm chi phí hàng tháng tương ứng
+  if (currentCharacter.expense && currentCharacter.expense > 0) {
+    currentCharacter.expense -= 20; // giả định chi phí nuôi con ban đầu là 20
+    if (currentCharacter.expense < 0) currentCharacter.expense = 0;
+  }
+
+  document.getElementById("eventBoard").innerHTML = `
+    😢 Sự kiện <b>Con bỏ nhà đi</b> đã xảy ra!  
+    Toàn bộ con cái rời khỏi bạn, chi phí nuôi con được xoá bỏ.
+  `;
+
+  updateFinance();
+  return;
+
+
+//================================CASE LẤY VỢ================================//  
+case "Lấy vợ":
+  if (currentCharacter.hasWife) {
+    document.getElementById("eventBoard").innerHTML =
+      "Bạn đã có vợ rồi 💍. Không thể cưới thêm!";
+    return;
+  }
+
+  // Hiển thị lựa chọn cưới vợ
+  document.getElementById("eventBoard").innerHTML = `
+    <p>Bạn gặp cơ hội <b>Lấy vợ</b>. Bạn có đồng ý không?</p>
+    <button id="btnAccept">Đồng ý</button>
+    <button id="btnReject">Từ chối</button>
+  `;
+
+  setTimeout(() => {
+    const btnAccept = document.getElementById("btnAccept");
+    const btnReject = document.getElementById("btnReject");
+
+    if (btnAccept) {
+      btnAccept.addEventListener("click", () => {
+        let wifeCost = 500;
+        let wifeBonus = 3000;
+
+        if (currentCharacter.cash >= wifeCost) {
+          updateCash(-wifeCost);
+          currentCharacter.hasWife = true;
+          currentCharacter.wifeBonus = wifeBonus;
+          currentCharacter.add3000NextDice = true; // bật flag để cộng từ lượt sau
+
+          document.getElementById("eventBoard").innerHTML =
+            `Bạn đã cưới vợ 💒 (Trừ $${formatMoney(wifeCost)}). 
+             Từ lượt tiếp theo, mỗi lần gieo xúc xắc sẽ cộng thêm $${formatMoney(wifeBonus)}.`;
+        } else {
+          document.getElementById("eventBoard").innerHTML =
+            "Bạn không đủ tiền để cưới vợ ❌";
+        }
+      });
+    }
+
+    if (btnReject) {
+      btnReject.addEventListener("click", () => {
+        document.getElementById("eventBoard").innerHTML =
+          "Bạn đã từ chối cơ hội lấy vợ.";
+      });
+    }
+  }, 0);
+
+  return;
+
+
+
+
+ 
+///===========================CASE SA THẢI====================================//  
+	        case "Sa thải":
+  // Cộng thêm 1000 vào chi phí hàng tháng
+currentCharacter.expense = (currentCharacter.expense || 0) + 1000;
+
+// Hiển thị log với dấu chấm ngăn nghìn
+cardHTML = `Bị sa thải: chi phí tăng $${formatMoney(1000)}`;
+break;
+  
+  
+//===========================CASE SA THẢI====================================//
+case "Công việc mới":
+  // Giảm $1000 khỏi chi phí hàng tháng
+  currentCharacter.expense = Math.max((currentCharacter.expense || 0) - 1000, 0);
+
+  cardHTML = `💼 Có công việc mới: chi phí giảm $${formatMoney(1000)}`;
+
+  break;
+
+
+
+//=============================LY HÔN===============================================//
+case "Ly hôn":
+  if (!currentCharacter.hasWife) {
+    document.getElementById("eventBoard").innerHTML =
+      "Bạn chưa có vợ 💁‍♂️<br> Không thể ly hôn 😅";
+    return;
+  }
+
+  // Lưu chi phí hiện tại (nếu có)
+  const lostWifeExpense = currentCharacter.wifeExpense || 0;
+
+  // Reset toàn bộ trạng thái liên quan đến vợ
+  currentCharacter.hasWife = false;
+  currentCharacter.wifeBonus = 0;
+  currentCharacter.wifeExpense = 0;
+
+  // Giảm chi phí định kỳ tương ứng
+  if (currentCharacter.expense && currentCharacter.expense > 0) {
+    currentCharacter.expense -= lostWifeExpense;
+    if (currentCharacter.expense < 0) currentCharacter.expense = 0;
+  }
+
+  // Thông báo
+  document.getElementById("eventBoard").innerHTML = `
+    💔 Bạn đã ly hôn.<br>
+    Mọi lợi ích từ vợ bị xóa bỏ.<br>
+    Chi phí hàng tháng giảm <b>$${formatMoney(lostWifeExpense)}</b>.
+  `;
+
+  updateFinance();
+  return;
+  
+//=================================Bị lừa===========================================================//
+    
+    case "Bị lừa":
+  if (!currentCharacter) break;
+
+  // Tính phần trăm tiền bị mất ngẫu nhiên từ 5% đến 50%
+  const minLoss = 5;
+  const maxLoss = 50;
+  const lossPercent = Math.floor(Math.random() * (maxLoss - minLoss + 1)) + minLoss;
+
+  const lossAmount = Math.round((currentCharacter.cash || 0) * (lossPercent / 100));
+  
+  // Trừ tiền mặt
+  updateCash(-lossAmount);
+
+  document.getElementById("eventBoard").innerHTML =
+  `<div class="card">
+     Bạn bị lừa! Mất ${lossPercent}% tiền mặt (~$${formatMoney(lossAmount)}) 😱
+   </div>`;
+  return; // thoát hàm để tránh ghi đè nội dung
+ 
+ 
+ //============================CASE TAI NẠN==================================//  
+ 
+  case "Tai nạn":
+  if (!currentCharacter) break;
+
+  // Tính phần trăm tiền bị mất ngẫu nhiên từ 5% đến 10%
+  const minAccident = 5;
+  const maxAccident = 10;
+  const accidentPercent = Math.floor(Math.random() * (maxAccident - minAccident + 1)) + minAccident;
+  const accidentAmount = Math.round((currentCharacter.cash || 0) * (accidentPercent / 100));
+
+  // Trừ tiền mặt
+  updateCash(-accidentAmount);
+
+  // Hiển thị thông báo
+ cardHTML = `Bạn gặp tai nạn! Mất ${accidentPercent}% tiền mặt (~$${formatMoney(accidentAmount)}) 😵`;
+
+  break;
+
+
+//============================CASE CƠ HỘI==================================//  
+       case "Cơ hội":
+    if (!currentCharacter) break;
+
+    // Phần trăm ngẫu nhiên nguyên từ 3% đến 10%
+    const minPercent = 3;
+    const maxPercent = 10;
+    const percent = Math.floor(Math.random() * (maxPercent - minPercent + 1)) + minPercent;
+
+    // Bonus tiền mặt (làm tròn)
+    const bonus = Math.round((currentCharacter.cash || 0) * (percent / 100));
+
+    // Cộng tiền vào cash
+    updateCash(bonus);
+
+    // Hiển thị thẻ bài
+    cardHTML = `
+    <h3>🎯 Cơ hội!</h3>
+    <p>Tiền mặt tăng ${percent}% (+$${formatMoney(bonus)})</p>
+`;
+    break;
+
+        default:
+          cardHTML = "Không có gì xảy ra.";
+      }
+
+      document.getElementById("eventBoard").innerHTML = `<div class="card">${cardHTML}</div>`;
+      // cập nhật dropdown (card có select động)
+      updateStockDropdown();
+      updateRealEstateDropdown();
+      updateFinance();
+    }
+    
+    //================================hết DRAWCARD====================================//
+    
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+  //=====================THÊM FUNCTION VÀO ĐÂY==================================//
+      
+
+function formatMoney(amount) {
+  if (isNaN(amount)) amount = 0;
+
+  // Ép kiểu và làm tròn chính xác 2 số
+  const rounded = Math.round((parseFloat(amount) + Number.EPSILON) * 100) / 100;
+
+  // Đảm bảo chỉ 2 chữ số thập phân
+  const parts = rounded
+    .toLocaleString("vi-VN", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    })
+    .split(",");
+
+  // Trong trường hợp muốn dùng dấu phẩy ngăn phần thập phân (chuẩn Việt)
+  if (parts.length === 2) {
+    return parts[0] + "," + parts[1];
+  } else {
+    return parts[0] + ",00";
+  }
+}
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+//=====================================màu áp dụng trong phần thẻ bài ==================================//
+
+
+    // ==== MUA / BÁN CỔ PHIẾU ====
+    function buyStock(symbol, price, name) {
+      if (!currentCharacter) return;
+      const qty = parseInt(document.getElementById("buyQuantity")?.value || "0");
+      if (!qty || qty <= 0) return alert("Nhập số lượng hợp lệ!");
+      const cost = qty * price;
+      if (currentCharacter.cash < cost) return alert("Không đủ tiền!");
+      
+      let existing = currentCharacter.assets.stocks.find(s => s.symbol === symbol);    //======Kiểm tra xem người chơi đã sở hữu cổ phiếu đó trước đó chưa====//
+      
+      
+      if (existing) {
+        existing.qty += qty;                                                //===== cộng thêm cổ phiếu mua cùng loại======//
+        
+      } else {
+        currentCharacter.assets.stocks.push({ symbol, name, qty, price });
+      }
+      updateCash(-cost);
+      
+      
+      document.getElementById("eventBoard").innerHTML += `
+  <p style="color: #ff1744;">                       <!-------------------màu của thông báo sau khi bấm mua cổ phiếu------------>
+    → Mua ${qty} ${name} với giá $${formatMoney(price)}/cổ phiếu
+  </p>
+`;
+     
+ 
+      
+      updateStockDropdown();
+      
+      
+      
+    }
+
+    function sellStock() {
+      if (!currentCharacter) return;
+      const select = document.getElementById("stockSelect");
+      const symbol = select?.value;
+      const qty = parseInt(document.getElementById("sellQuantity")?.value || "0");
+      
+      if (!symbol || !qty || qty <= 0) return alert("Sai dữ liệu!");
+      const stock = currentCharacter.assets.stocks.find(s => s.symbol === symbol);
+      
+      if (!stock || stock.qty < qty) return alert("Không đủ cổ phiếu!");
+      const revenue = qty * stock.price;
+      stock.qty -= qty;
+      
+      if (stock.qty === 0) {
+        currentCharacter.assets.stocks = currentCharacter.assets.stocks.filter(s => s.symbol !== symbol);
+      }
+      updateCash(revenue);
+      document.getElementById("eventBoard").innerHTML +=
+  `<p style="color: #ff1744;">→ Bán ${qty} ${stock.name} thu về $${formatMoney(revenue)}</p>`;
+
+      updateStockDropdown();
+    }
+
+
+
+
+  
+     
+//========================================================================//  
+   // ==== MUA / BÁN BĐS ====
+function buyRealEstate(symbol, name, price, rent) {
+  if (!currentCharacter) return;
+
+  // Lấy giá trị và ép kiểu về số
+  const qtyInput = document.getElementById("buyQuantity");
+  const qty = parseInt(qtyInput.value, 10);
+
+  // Kiểm tra hợp lệ
+  if (isNaN(qty) || qty <= 0) {
+    alert("Vui lòng nhập số lượng hợp lệ!");
+    return;
+  }
+
+  const totalCost = price * qty;
+
+  if (currentCharacter.cash < totalCost) {
+    alert("Không đủ tiền!");
+    return;
+  }
+
+  // Kiểm tra xem đã sở hữu loại BĐS này chưa
+  let estate = currentCharacter.assets.realEstate.find(e => e.symbol === symbol);
+  if (estate) {
+    estate.qty += qty;
+  } else {
+    currentCharacter.assets.realEstate.push({
+      symbol,
+      name,
+      value: price,
+      rent,
+      qty
+    });
+  }
+
+  // Cập nhật thu nhập thụ động
+  currentCharacter.incomePassive = (currentCharacter.incomePassive || 0) + (rent * qty);
+
+  // Trừ tiền mặt
+  updateCash(-totalCost);
+
+  // Hiển thị thông báo đẹp
+  document.getElementById("eventBoard").innerHTML += 
+    `<p style="color: #ff1744;">→ Mua ${qty} căn ${name} giá $${formatMoney(price)}/căn, thuê +$${formatMoney(rent * qty)}/tháng</p>`;
+
+  updateRealEstateDropdown();
+}
+
+
+
+function sellRealEstate() {
+  if (!currentCharacter) return;
+
+  const select = document.getElementById("realEstateSelect");
+  const symbol = select?.value;
+  if (!symbol) return alert("Chưa chọn BĐS để bán!");
+
+  // Lấy và ép kiểu số lượng
+  const qtyInput = document.getElementById("sellQuantity");
+  const qty = parseInt(qtyInput.value, 10);
+
+  if (isNaN(qty) || qty <= 0) {
+    alert("Vui lòng nhập số lượng hợp lệ!");
+    return;
+  }
+
+  // Tìm tài sản trong danh sách
+  const estate = currentCharacter.assets.realEstate.find(e => e.symbol === symbol);
+  if (!estate) return alert("Không tìm thấy tài sản!");
+
+  if (estate.qty < qty) return alert("Không đủ số lượng để bán!");
+
+  // Tính tổng giá trị và cập nhật
+  const totalValue = estate.value * qty;
+  updateCash(totalValue);
+
+  // Giảm thu nhập thụ động tương ứng
+  currentCharacter.incomePassive -= estate.rent * qty;
+
+  // Giảm số lượng
+  estate.qty -= qty;
+
+  // Nếu bán hết thì xóa khỏi danh sách
+  if (estate.qty <= 0) {
+    currentCharacter.assets.realEstate = currentCharacter.assets.realEstate.filter(e => e.symbol !== symbol);
+  }
+
+  // Ghi log ra bảng sự kiện
+  document.getElementById("eventBoard").innerHTML += 
+    `<p style="color: #ff1744;">→ Bán ${qty} căn ${estate.name}, thu $${formatMoney(totalValue)}, giảm thuê -$${formatMoney(estate.rent * qty)}/tháng</p>`;
+
+  updateRealEstateDropdown();
+}
+  
+ //========================================================================//  
+    function skipDeal() {
+      if (!currentCharacter) return;
+      document.getElementById("eventBoard").innerHTML += "<p>→ Bạn bỏ qua cơ hội.</p>";
+    }
+
+
+
+//========================================================================//  
+//=== vay ngân hàng==//
+function takeLoan(maxAmount) {
+  if (!currentCharacter) return;
+  if (!maxAmount || maxAmount <= 0) {
+    alert("Bạn không đủ điều kiện vay!");
+    return;
+  }
+
+  currentCharacter.cash += maxAmount;
+  currentCharacter.debt = (currentCharacter.debt || 0) + maxAmount;
+  alert(`Bạn đã vay $${maxAmount}. Nợ hiện tại: $${currentCharacter.debt}`);
+  updateFinance();
+}
+
+//===============================================================================//  
+//== trả nợ ngân hàng==//
+
+function repayLoan() {
+  if (!currentCharacter.debt || currentCharacter.debt <= 0) {
+    alert("Bạn không có nợ ngân hàng!");
+    return;
+  }
+
+  let repayAmount = parseInt(prompt(`Bạn có nợ $${currentCharacter.debt}. Nhập số tiền muốn trả:`));
+  if (!repayAmount || repayAmount <= 0) {
+    alert("Số tiền không hợp lệ!");
+    return;
+  }
+
+  if (repayAmount > currentCharacter.cash) {
+    alert("Bạn không đủ tiền mặt để trả!");
+    return;
+  }
+
+  currentCharacter.cash -= repayAmount;
+  currentCharacter.debt -= repayAmount;
+  alert(`Bạn đã trả $${repayAmount}. Nợ còn lại: $${currentCharacter.debt}`);
+}
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+//===============================gửi tiết kiệm ngân hàng ============================//
+
+// ============================
+// Hàm hiển thị thông báo vào bankStatus
+// ============================
+function showBankMessage(message, color="#000") {
+    const bankStatus = document.getElementById("bankStatus");
+    if (!bankStatus) return;
+
+    const p = document.createElement("p");   // tạo thẻ <p> mới
+    p.innerText = message;                   // nội dung thông báo
+    p.style.color = color;                   // màu chữ
+    p.style.fontWeight = "bold";             // in đậm
+    bankStatus.appendChild(p);               // append vào DOM
+}
+
+// ============================
+// Gửi tiền vào ngân hàng
+// ============================
+function depositToBank() {
+    const percent = parseFloat(document.getElementById("depositPercent").value);
+    if (isNaN(percent) || percent <= 0) {
+        showEventMessage("⚠️ Vui lòng chọn % hợp lệ trước khi gửi!", "#f57f17");
+        return;
+    }
+
+    if (!currentCharacter) {
+        alert("Bạn chưa chọn nhân vật!");
+        return;
+    }
+
+    const amount = currentCharacter.cash * (percent / 100);
+    if (amount > currentCharacter.cash) {
+        alert("Bạn không đủ tiền mặt để gửi!");
+        return;
+    }
+
+    // Trừ tiền mặt, cộng vào tiết kiệm
+    currentCharacter.cash -= amount;
+    currentCharacter.saving = (currentCharacter.saving || 0) + amount;
+
+    // Hiển thị thông báo trực tiếp vào PPP
+    const PPP = document.getElementById("PPP");
+if (PPP) {
+    PPP.innerHTML = ""; // xóa hết thông báo cũ
+    const p = document.createElement("p");
+    p.innerText = `Số dư: $${formatMoney(currentCharacter.saving)}`;
+    p.style.color = "#1565c0";
+    p.style.fontWeight = "bold";
+    PPP.appendChild(p);
+}
+}
+
+// ============================
+// Rút tiền từ ngân hàng
+// ============================
+function withdrawFromBank() {
+    const percent = parseFloat(document.getElementById("withdrawPercent").value);
+    if (isNaN(percent) || percent <= 0) {
+        const eventBoard = document.getElementById("eventBoard");
+        if (eventBoard) {
+            const p = document.createElement("p");
+            p.innerText = "⚠️ Vui lòng chọn % hợp lệ trước khi rút!";
+            p.style.color = "#f57f17";
+            p.style.fontWeight = "bold";
+            eventBoard.appendChild(p);
+        }
+        return;
+    }
+
+    if (!currentCharacter) {
+        alert("Bạn chưa chọn nhân vật!");
+        return;
+    }
+
+    const available = currentCharacter.saving || 0;
+    const withdrawAmount = available * (percent / 100);
+
+    if (withdrawAmount <= 0) return alert("Không thể rút 0$!");
+    if (withdrawAmount > available) return alert("Bạn không đủ tiền tiết kiệm để rút!");
+
+    // 💰 Cập nhật số dư thực tế
+    currentCharacter.cash += withdrawAmount;   // cộng vào tiền mặt
+    currentCharacter.saving -= withdrawAmount; // trừ khỏi tiết kiệm
+
+    // 🧾 Hiển thị thông báo kết quả
+    const PPP = document.getElementById("PPP");
+    if (PPP) {
+        const p = document.createElement("p");
+        p.innerHTML = 
+            `💸 Đã rút <b>$${formatMoney(withdrawAmount)}</b><br>` +
+            `Còn lại: <b>$${formatMoney(currentCharacter.saving)}</b>`;
+        p.style.color = "#b71c1c";      // màu đỏ
+        p.style.fontWeight = "bold";    // in đậm
+        PPP.appendChild(p);
+    }
+    updateFinance();
+
+}
+
+// ============================
+function playGame() {
+  if (!currentCharacter) return;
+
+  const eventBoard = document.getElementById("eventBoard");
+  if (eventBoard) eventBoard.innerHTML = ""; // 🔄 làm sạch trước mỗi lượt
+
+  // --- 1️⃣ Cộng lãi ngân hàng ---
+  if (currentCharacter.saving > 0) {
+    let interest = currentCharacter.saving * 0.05; // 5% lãi
+    currentCharacter.cash += interest;
+
+    if (eventBoard) {
+      const p = document.createElement("p");
+      p.innerText = `💰 Lãi 5% từ ngân hàng: $${formatMoney(interest)} được cộng vào tiền mặt!`;
+      p.style.color = "#1565c0";
+      p.style.fontWeight = "bold";
+      eventBoard.appendChild(p);
+    }
+
+    // Cập nhật hiển thị
+    const cash = document.getElementById("cash");
+    if (cash) cash.innerText = `$${formatMoney(currentCharacter.cash)}`;
+
+    const PPP = document.getElementById("PPP");
+    if (PPP) {
+      PPP.innerHTML = `<p style="color:#1565c0;font-weight:bold;">Số dư: $${formatMoney(currentCharacter.saving)}</p>`;
+    }
+  }
+
+ 
+
+  // --- 3️⃣ Cộng thêm chi phí sinh hoạt cố định (20$/lượt) ---
+  currentCharacter.expense += 20;
+
+  // --- 4️⃣ Trừ chi phí tổng ---
+  updateCash(-currentCharacter.expense);
+  updateFinance();
+
+  // --- 5️⃣ Kiểm tra TỰ DO TÀI CHÍNH ---
+  if (currentCharacter.income >= currentCharacter.expense * 10 && !currentCharacter.isFinancialFree) {
+    if (eventBoard) {
+      const p = document.createElement("p");
+      p.innerText = `🎉 Chúc mừng! Dòng tiền của bạn gấp 10 lần chi phí — bạn đã đạt được *TỰ DO TÀI CHÍNH*! 💸`;
+      p.style.color = "#2e7d32"; // xanh lục – biểu tượng của sự sung túc
+      p.style.fontWeight = "bold";
+      p.style.fontSize = "18px";
+      p.style.textShadow = "0 0 6px #81c784";
+      eventBoard.appendChild(p);
+    }
+    currentCharacter.isFinancialFree = true; // chỉ thông báo 1 lần
+  }
+}
+
+
+
+
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+//===================================xóa các thông báo giao dịch cũ và hiện các thông báo giao dịch mới======//
+
+
+
+//==============================CHỈNH MÀU thông báo trong mục bảng tài chính==========================================//
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+//==============================thông báo trong mục bảng tài chính==========================================//  
+  
+    // ==== CẬP NHẬT DANH SÁCH CỔ PHIẾU ====
+function updateStockDropdown() {
+  const select = document.getElementById("stockSelect");
+  if (select) {
+    select.innerHTML = "";
+    (currentCharacter.assets.stocks || []).forEach(s => {
+      const opt = document.createElement("option");
+      opt.value = s.symbol;
+      opt.textContent = `${s.name} (${s.qty || 0} cp) - $${s.price}`;
+      select.appendChild(opt);
+    });
+  }
+
+  // Hiển thị danh mục đầu tư
+  const port = document.getElementById("portfolio");
+  if (port) {
+    port.innerHTML = "";
+    if ((currentCharacter.assets.stocks || []).length === 0) {
+      port.innerHTML = "<li><span>0</span></li>";
+    } else {
+      (currentCharacter.assets.stocks || []).forEach(s => {
+        port.innerHTML += `
+        <li style="color: #ff1744;">
+          📊 ${s.name}:<br> ${s.qty || 0} cổ phiếu - Giá $${formatMoney(s.price)}  
+        </li>
+         
+        `;
+      });
+    }
+  }
+}
+
+
+
+
+
+
+// ==== CẬP NHẬT DANH SÁCH BẤT ĐỘNG SẢN ====
+function updateRealEstateDropdown() {
+  const select = document.getElementById('realEstateSelect');
+  if (select) {
+    select.innerHTML = '';
+    (currentCharacter.assets.realEstate || []).forEach(e => {
+      const option = document.createElement('option');
+      option.value = e.symbol;
+      option.textContent = `${e.name} (x${e.qty || 1}) <br> Giá $${e.value} - Thuê $${e.rent}/tháng`;
+      select.appendChild(option);
+    });
+  }
+  // Hiển thị danh sách BĐS (nếu có phần tử hiển thị)
+  const realEstateList = document.getElementById("realEstateList");
+  if (realEstateList) {
+    realEstateList.innerHTML = "";
+    if ((currentCharacter.assets.realEstate || []).length === 0) {
+      realEstateList.innerHTML = "<li><span>0</span></li>";
+    } else {
+      (currentCharacter.assets.realEstate || []).forEach(e => {
+        realEstateList.innerHTML += `
+          <li style="color: #ff1744;">
+          🏠 ${e.name} <br> ${e.qty || 1} căn <br> Giá $${e.value} <br> Thuê +$${e.rent * (e.qty || 1)}/tháng</li>
+        `;
+      });
+    }
+  }
+}
+
+
+//===================== thông báo tự do tài chính ====================//
+
+//========================================================================//  
+    // ==== TIỆN ÍCH ====
+    function pickRandom(arr) {
+      return arr[Math.floor(Math.random()*arr.length)];
+    }
+
+
+//========================================================================//  
+    // ==== INIT: render board + giữ nguyên UI của bạn ====
+    createBoard();
+  </script>
+</body>
+</html>
+
+
+
